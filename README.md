@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/holographic-foil.svg" alt="kkf — AI TOOLING · HOMELAB (lv.7)" width="100%" />
+</p>
 
-<!--
-**kukafeiii/kukafeiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### dossier
 
-Here are some ideas to get you started:
+折腾 AI 工具、家庭服务器和开源小工具。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### encounters
+
+- **Building** · dsh plugins
+- **Running** · Magpie gateway + fnOS NAS
+- **Playing** · Home Assistant
+
+### find
+
+[github.com/kukafeiii](https://github.com/kukafeiii)
+
+### selected works
+
+- [dsh-powerhub](https://github.com/kukafeiii/dsh-powerhub) — DSH restart / shutdown / autostart
+- [dsh-model-line](https://github.com/kukafeiii/dsh-model-line) — current model, one line
+- [qq-muse-bridge](https://github.com/kukafeiii/qq-muse-bridge) — QQ bot bridge for Muse
+- [learn-new-domain-skill](https://github.com/kukafeiii/learn-new-domain-skill) — AI coach for new domains
